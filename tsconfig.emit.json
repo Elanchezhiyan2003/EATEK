@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "declaration": false,
+    "emitDeclarationOnly": false,
+    "outDir": "js-out",
+    "sourceMap": true,
+    "inlineSources": false,
+    "jsx": "react-jsx",
+    "isolatedModules": false,
+    "allowImportingTsExtensions": false
+  },
+  "include": ["src"]
+}
+
+

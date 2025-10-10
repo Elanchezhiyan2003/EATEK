@@ -1,0 +1,8 @@
+/* App-level overrides and layout helpers */
+
+/* Example: ensure root stretches full height */
+#root {
+  min-height: 100vh;
+}
+
+
